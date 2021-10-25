@@ -1,0 +1,170 @@
+\documentclass[11pt, letterpaper,sans]{moderncv}        % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
+
+% moderncv themes
+\moderncvstyle{banking}                            % style options are 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\moderncvcolor{blue}
+%\renewcommand{\familydefault}{\sfdefault}         % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
+\nopagenumbers{}
+
+\usepackage{xpatch}
+
+\xpatchcmd\cventry{,}{}{}{}
+
+
+% character encoding
+\usepackage[utf8]{inputenc}    
+\usepackage{pdfpages}%
+% if you are not using xelatex ou lualatex, replace by the encoding you are using
+\usepackage{multicol}
+\usepackage{tabularx}
+% adjust the page margins
+\usepackage[top=0.1cm, bottom=0.5cm, left=1.5cm, right=1.5cm]{geometry}
+\recomputelengths
+\usepackage{array}
+%\setlength{\hintscolumnwidth}{3cm}                % if you want to change the width of the column with the dates
+%\setlength{\makecvtitlenamewidth}{10cm}           % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+% personal data
+
+\name{Mukund}{Sundararajan}
+\vspace*{3mm}
+\phone[mobile]{(604)~499~7635}
+% \phone[fixed]{+2~(345)~678~901}
+% \phone[fax]{+3~(456)~789~012}
+\email{mukund.sundar@alumni.ubc.ca}
+\social[linkedin][www.linkedin.com/in/mukund-sundararajan-2a7720158/]{mukund-sundararajan}
+%\social[github]{mukund0299}   
+% \extrainfo{additional information}
+
+%-------------------------------------------------------------------------------
+%            content
+%-------------------------------------------------------------------------------
+\begin{document}
+	\vspace*{-1.05mm}
+	\makecvtitle
+	\vspace*{-10mm}
+	
+	\section{Work Experience}
+
+	\cventry{Sep 2018 -- Current (Seasonal)}{Teaching Assistant}{UBC Department of Computer Science}{Vancouver}{}{
+		\begin{itemize}
+			\item Served as a TA for 2 terms with CPSC 210 (Software Construction), 2 terms with CPSC 213 (Introduction to Computer Systems), 1 term with CPSC 310 (Introduction to Software Engineering)
+			\item Conducted labs with prepared lessons, and hosted office hours to mentor students regarding personal project development and answer questions regarding course material.
+			\item Assisted in the transition to new platform for assessments by transferring questions and building autograders.   
+		\end{itemize}
+	}
+	\cventry{Jan 2020 -- Dec 2020; May 2021 - Aug 2021}{Software Developer Co-op}{Visier}{Vancouver}{}{
+		\begin{itemize}
+			\item Designed and implemented the decommissioning and migration of certain tables from \textbf{PostgreSQL} to \textbf{Cassandra}, which involved redesigning the schema, building associated classes, and monitoring for issues through a \textbf{Splunk} dashboard.
+			\item Reduced storage costs and provided better data retention policies to users by designing end-to-end features allowing users to configure policies that automatically delete data from filesystem and databases.
+			\item Maintained a company-wide deployment of the application with \textbf{Jenkins} automation for backups, restarts, and daily data uploads as well as \textbf{ElasticStack} for searching logs.
+			\item Implemented better \textbf{Kubernetes} integration into the application allowing internal users to cancel ETL jobs, resulting in reduced toil for SRE by eliminating need for manual cancellations.
+			\item Fixed bugs and implemented features within an agile framework incorporating story planning, daily scrums, code review, and Jira tracking on ETL job framework and pipelines.
+		\end{itemize}
+	}
+	
+	\section{Education}
+	\cventry{Sep 2017 -- May 2022}{BA Economics, BSc Computer Science (Dual Degree)}{University of British Columbia}{Vancouver}{}{
+		GPA: 90.9\%; Dean’s List (Arts) 2017W, 2018W, 2019W; Science Scholar 2019W \\
+		{\bfseries Scholarships:}
+		\begin{itemize}
+			\item Faculty of Science International Student Scholarship \hfill {\itshape Dec 2020}
+			\item Trek Excellence Scholarship (Awarded to top 5\% of students) \hfill {\itshape Aug 2020/19/18}
+			\item Outstanding International Student Scholarship \hfill {\itshape Aug 2017}
+		\end{itemize}
+		}
+
+	\section{Technical Skills}
+	\begin{center}
+		\begin{tabular}{ m{17em} m{30em} }
+			\textbf{Languages} & Scala, Java, Python, Typescript, C, Assembly \\
+			\textbf{Libraries/Framework/Database} & Mockito, JUnit, Selenium, Kubernetes, Cassandra, PostgreSQL \\
+			\textbf{Tools/Environment} & Git, Jira, Docker, Splunk, IntelliJ, VScode
+		\end{tabular}
+	\end{center}
+
+	\section{Projects}
+	\newcommand{\projectEntry}[7][.25em]{
+		\begin{tabularx}{\maincolumnwidth}{X Y R}%
+			{\bfseries #4} & #5 & {\itshape #2}\\%
+		\end{tabularx}%
+		\ifx&#7&%
+		\else{\\%
+			\begin{minipage}{\maincolumnwidth}%
+				\small#7%
+		\end{minipage}}\fi%
+		\par\addvspace{#1}
+	}
+
+	\projectEntry{Mar 2021}{}{Netcat [Academic]}{C}{}{
+		\begin{itemize}
+			\item Paired programming assignment emulating the features of netcat, allowing user to act as either client or server
+			\item Implemented client side functionality using both polling and threading, with two-way communication, timeouts, and automatic connection shutdown
+		\end{itemize}}
+
+	\projectEntry{Mar 2021}{}{Campus Explorer [Academic]}{Typescript, Chai}{}{
+		\begin{itemize}
+			\item Worked in a group of two to implement an API allowing users to add datasets with course statistics and building information and then query the info using a DSL
+			\item Implemented dataset extraction by unzipping uploaded zip and extracting rows from JSON and HTML formatted files, designed extensive unit testing, and peer reviewed DSL implementation and query execution.
+		\end{itemize}}
+
+	\projectEntry{Dec 2019}{}{SuperRent [Academic]}{Java, Oracle DBMS}{}{
+		\begin{itemize}
+			\item Worked in a group of three to design an application that emulates a car rental agency, keeping track of cars, customers, payment, and rental periods in a normalised database.
+			\item Used JavaFX to develop a front-end allowing users to view and filter available cars, reserve cars for a rental period, and return previously rented cars.
+		\end{itemize}}
+
+		
+	% \projectEntry{Jan 2019}{}{UBC Eats [Hackathon]}{Python, Flask}{}{
+	% 	\begin{itemize}
+	% 		\item Worked in a group of five to develop an application that scrapes student meal plan transactions using HTML parsing and display the results. 
+	% 		\item Used folium and matplotlib to visualize data and generate insights using a heat map to show transaction hot spots, pie chart, and summary statistics. 
+	% \end{itemize}}
+	
+	% \projectEntry{Apr 2018}{}{Buses 'R' Us [Academic]}{Java, Android}{}{
+	% 	\begin{itemize}
+	% 		\item Filled in code that queries TransLink API for bus route, current location of buses, and stops information and parses the JSON output from UML diagrams and provided code.
+	% 		\item Designed extensive tests using Junit and fixed the buggy code using the debugger in IntelliJ \item Implemented the logic that displays the queried information on an Android application using a map.
+	% 	\end{itemize}}
+	
+	% \projectEntry{May 2017}{}{Basic Statistics [Personal]}{Python, Tkinter}{}{
+	% 	\begin{itemize}
+	% 		\item Reads Excel data from file and generates summary statistics, histograms, box plots, and linear regression
+	% 		\item Used Tkinter to design a UI that accepts user input for generating confidence intervals and hypothesis tests
+	% 	\end{itemize}}
+	
+	% \section{Achievements}
+
+	% \newcommand{\achievementEntry}[7][.25em]{
+	% 	\begin{tabular*}{\maincolumnwidth}{@{\extracolsep{\fill}}l r}%
+	% 		{\bfseries #4} & {\itshape #2}\\%
+	% 	\end{tabular*}%
+	% 	\ifx&#7&%
+	% 	\else{\\%
+	% 		\begin{minipage}{\maincolumnwidth}%
+	% 			\small#7%
+	% 	\end{minipage}}\fi%
+	% 	\par\addvspace{#1}
+	% }
+
+	% \achievementEntry{Dec 2020}{}{Faculty of Science International Student Scholarship, University of British Columbia}{}{}{
+	% 	Awarded in recognition of strong academic achievement, engagement in the Faculty, and the potential to make a scholarly contribution within the chosen field of study.
+	% }
+
+	% \achievementEntry{Aug 2018/19/20}{}{Trek Excellence Scholarship, University of British Columbia}{}{}{
+	% 	Awarded to top 5\% of students, for 2017/18/19W.
+	% }
+
+	% \achievementEntry{Aug 2017}{}{Outstanding International Student Scholarship, University of British Columbia}{}{}{
+	% 	Awarded in recognition of strong academic achievements and extracurricular contributions.
+	% }
+
+	% \vspace{-1.0em}
+	
+	% \section{Volunteer Experience}
+	% \cventry{Oct 2017 -- Apr 2018}{Global Affairs Team}{UBC International Students' Association}{}{}{
+	% Initiated connections and liaised with various cultural clubs on campus to collaborate on events and handle queries
+	% }
+	
+\end{document}
