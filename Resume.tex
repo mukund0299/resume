@@ -46,66 +46,78 @@
 	
 	\section{Work Experience}
 
-	\cventry{Jul 2022 -- Present}{Software Developer \& Delivery Manager, Investment Tech - Portfolio Management}{Orbis Investments}{Vancouver}{}{
+	\cventry{Jul 2022 -- Present}{Software Developer \& Delivery Manager,
+	Investment Tech - Portfolio Management}{Orbis Investments}{Vancouver}{}{
 		\begin{itemize}
-			\item Worked closely with business in order to support a new segregated mandate with unique reporting requirements, allowing fund reporting to automate data calculation, report generation, and independent report verification.
-			\item Reduced \textbf{AWS} bills by 40\% annually through close analysis of server usage and rightsizing them by deploying changes through \textbf{Terraform}, as well as adding continuous monitoring and load balancers to ensure that performance remains stable.
-			\item Implemented transaction validation rules in a messaging-first architecture and designed mobile friendly pages in \textbf{React} in a major project to revamp the online transacting module of the website, greatly improving the user experience of submitting transactions and viewing holdings.
-			\item Worked in a sprint structure to resolve bugs, implement smaller features, as well as mitigate time-sensitive production issues on rotation for internal tools used by the reporting and client services teams within a \textbf{microservice architecture}.
+			\item Reduced \textbf{AWS} infrastructure costs by 40\% annually by
+			rightsizing compute resources, deploying \textbf{Terraform} changes, and
+			adding monitoring and load balancers to maintain stable performance.
+			\item Designed and deployed an \textbf{Aurora PostgreSQL} database and API
+			service on \textbf{EKS} (provisioned with \textbf{Terraform}, secured with \textbf{IAM}),
+			enabling asynchronous collaboration on stock sentiment and
+			investment ideas, with frontend integration.
+			\item Contributed to a greenfield portfolio management system: built
+			backend API to reconcile multiple data sources and implemented
+			custom sorting and grouping in \textbf{React AG-Grid}; optimized performance by
+			cutting load times from 30-90s to 6-10s through parallelized
+			loading and by rewriting an upstream service with improved caching.
+			\item Executed a complex refactor of a database schema underpinning
+			investment discovery tool used by portfolio managers, restructuring data models to accommodate
+			inconsistent sources and improve maintainability with additional
+			test coverage.
+			\item Collaborated with the team to revamp the online transacting
+			module, implementing transaction validation rules in a
+			messaging-first architecture and building responsive React pages for
+			mobile-friendly transaction submission and holdings views.
+			\item Took on delivery manager responsibilities alongside
+			engineering, running all Scrum ceremonies and coordinating with
+			product owners and technical leadership to improve delivery
+			consistency, cross-team alignment, and reporting metrics.
+		\end{itemize}
+	}
+	\vspace{1mm}
+	\cventry{Jan 2020 -- Dec 2020; May 2021 - Aug 2021}{Software Developer Co-op, Data Provisioning Team}{Visier}{Vancouver}{}{
+		\begin{itemize}
+			\item Decommissioned legacy \textbf{PostgreSQL} tables and migrated
+			data to \textbf{Cassandra}, redesigning schemas and building
+			supporting classes, with monitoring through a custom \textbf{Splunk}
+			dashboard to ensure reliability.
+			\item Built self-service retention policy features enabling users to
+			configure automated deletion of data in files and databases, reducing storage costs and improving compliance.
+			\item Set up an internal deployment of the application with \textbf{Jenkins}
+			pipelines for automated backups, restarts, and daily uploads, and
+			integrated \textbf{ElasticStack} for log aggregation and monitoring.
+			\item Implemented better \textbf{Kubernetes} integration into the application allowing internal users to cancel ETL jobs, resulting in reduced toil for SRE by eliminating need for manual cancellations.
 		\end{itemize}
 	}
 
+	\vspace{1mm}
 	\cventry{Sep 2018 -- Dec 2021 (Seasonal)}{Teaching Assistant}{UBC Department of Computer Science}{Vancouver}{}{
 		\begin{itemize}
-			\item Served as a TA for 2 terms with CPSC 210 (Software Construction), 2 terms with CPSC 213 (Introduction to Computer Systems), 1 term with CPSC 310 (Introduction to Software Engineering)
+			\item TA for multiple Computer Science courses, including Software Construction (CPSC 210), Computer Systems (CPSC 213), and Software Engineering (CPSC 310).
 			\item Conducted labs with prepared lessons, hosted office hours to mentor students regarding personal project development, and answered questions regarding course material.
-			\item Assisted in the transition to new platform for assessments by transferring questions and building autograders.   
-		\end{itemize}
-	}
-	\cventry{Jan 2020 -- Dec 2020; May 2021 - Aug 2021}{Software Developer Co-op, Data Provisioning Team}{Visier}{Vancouver}{}{
-		\begin{itemize}
-			\item Designed and implemented the decommissioning and migration of certain tables from \textbf{PostgreSQL} to \textbf{Cassandra}, which involved redesigning the schema, building associated classes, and monitoring for issues through a \textbf{Splunk} dashboard.
-			\item Reduced storage costs and provided better data retention policies to users by designing end-to-end features allowing users to configure policies that automatically delete data from filesystem and databases.
-			\item Maintained a company-wide deployment of the application with \textbf{Jenkins} automation for backups, restarts, and daily data uploads as well as \textbf{ElasticStack} for searching logs.
-			\item Implemented better \textbf{Kubernetes} integration into the application allowing internal users to cancel ETL jobs, resulting in reduced toil for SRE by eliminating need for manual cancellations.
-			\item Fixed bugs and implemented features within an agile framework incorporating story planning, daily scrums, code review, and Jira tracking on ETL job framework and pipelines.
+			\item Supported transition to a new assessment platform by migrating question banks and developing automated grading tools.
 		\end{itemize}
 	}
 	
 	\section{Education}
-	\cventry{Sep 2017 -- May 2022}{BSc Computer Science, BA Economics (Dual Degree)}{University of British Columbia}{Vancouver}{}{
+	\cventry{Sep 2017 -- May 2022}{BSc Computer Science and BA Economics (Dual Degree)}{University of British Columbia}{Vancouver}{}{
 		GPA: 91.6\%; Relevant Coursework: Computer Networking, Distributed Systems, Advanced Relational Databases, Machine Learning and Data Mining, Computer Hardware and Operating Systems, Intermediate Algorithm Design and Analysis \\
 		{\bfseries Scholarships:}
 		\begin{itemize}
-			\item Faculty of Science International Student Scholarship \hfill {\itshape Nov 2021/20}
-			\item Trek Excellence Scholarship (Awarded to top 5\% of students) \hfill {\itshape Aug 2020/19/18}
+			\item Faculty of Science International Student Scholarship \hfill
+			{\itshape Nov 2021, Nov 2020}
+			\item Trek Excellence Scholarship (Awarded to top 5\% of students)
+			\hfill {\itshape Aug 2020, Aug 2019, Aug 2018}
 			\item Outstanding International Student Scholarship \hfill {\itshape Aug 2017}
 		\end{itemize}
 		}
 
 	\section{Technical Skills}
-		\begin{tabular}{ m{17em} m{30em} }
-			\textbf{Languages} & \small Scala, C\#, Java, Python, Typescript, C \\
-			\textbf{Libraries/Framework/Database} & \small React, Kubernetes, .NET, Cassandra, SQL Server \\
-			\textbf{Tools/Environment} & \small Git, Azure DevOps, Octopus, Docker, Splunk, AWS
-		\end{tabular}
-
-	\section{Projects}
-	\newcommand{\projectEntry}[7][.25em]{
-		\begin{tabularx}{\maincolumnwidth}{X Y R}%
-			{\bfseries #4} & #5 & {\itshape #2}\\%
-		\end{tabularx}%
-		\ifx&#7&%
-		\else{\\%
-			\begin{minipage}{\maincolumnwidth}%
-				\small#7%
-		\end{minipage}}\fi%
-		\par\addvspace{#1}
-	}
-
-	\projectEntry{Mar 2021}{}{Netcat}{C}{}{
-		\begin{itemize}
-			\item Paired programming assignment emulating the features of netcat, allowing user to act as either client or server
-			\item Implemented client side functionality using both polling and threading, with two-way communication, timeouts, and automatic connection shutdown
-		\end{itemize}}
+	\begin{tabular}{ m{17em} m{30em} }
+		\textbf{Languages} & \small C\#, Scala, Java, TypeScript, Terraform \\
+		\textbf{Frameworks \& Databases} & \small React, .NET, PostgreSQL, Cassandra, SQL Server \\
+		\textbf{Tools \& Platforms} & \small Azure DevOps (CI/CD), Jenkins, Docker, AWS, Kubernetes \\
+		\textbf{Monitoring/Logging} & \small Splunk, ElasticStack
+	\end{tabular}
 \end{document}
