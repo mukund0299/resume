@@ -1,0 +1,21 @@
+Orbis
+
+- Reduced AWS infrastructure costs by 40% annually by rightsizing compute resources, deploying Terraform changes, and adding monitoring and load balancers to maintain stable performance.
+- Designed and deployed an Aurora PostgreSQL database and API service on EKS (provisioned with Terraform, secured with IAM), enabling asynchronous collaboration on stock sentiment and investment ideas, with frontend integration.
+- Contributed to a greenfield portfolio management system: built backend API to reconcile multiple data sources and implemented custom sorting and grouping in React AG-Grid; optimized performance by cutting load times from 30-90s to 6-10s through parallelized loading and by rewriting an upstream service with improved caching.
+- Executed a complex refactor of a database schema underpinning investment discovery tool used by portfolio managers, restructuring data models to accommodate inconsistent sources and improve maintainability with additional test coverage.
+- Collaborated with the team to revamp the online transacting module, implementing transaction validation rules in a messaging- first architecture and building responsive React pages for mobile-friendly transaction submission and holdings views.
+- Took on delivery manager responsibilities alongside engineering, running all Scrum ceremonies and coordinating with product owners and technical leadership to improve delivery consistency, cross-team alignment, and reporting metrics.
+
+Visier
+
+- Decommissioned legacy PostgreSQL tables and migrated data to Cassandra, redesigning schemas and building supporting classes, with monitoring through a custom Splunk dashboard to ensure reliability.
+- Built self-service retention policy features enabling users to configure automated deletion of data in files and databases, reducing storage costs and improving compliance.
+- Set up an internal deployment of the application with Jenkins pipelines for automated backups, restarts, and daily uploads, and integrated ElasticStack for log aggregation and monitoring.
+- Implemented better Kubernetes integration into the application allowing internal users to cancel ETL jobs, resulting in reduced toil for SRE by eliminating need for manual cancellations.
+
+UBC
+
+- TA for multiple Computer Science courses, including Software Construction (CPSC 210), Computer Systems (CPSC 213), and Software Engineering (CPSC 310).
+- Conducted labs with prepared lessons, hosted office hours to mentor students regarding personal project development, and answered questions regarding course material.
+- Supported transition to a new assessment platform by migrating question banks and developing automated grading tools.
